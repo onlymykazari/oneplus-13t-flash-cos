@@ -153,3 +153,10 @@ Platform-Tools\fastboot.exe reboot recovery
 
 - XDA：[Convert OnePlus 13T to 13S (PKX110)](https://xdaforums.com/t/closed-rom-pkx110-oxygenos-convert-oneplus-13t-to-13s.4743853/)
 - DroidWin：[How to Convert OnePlus 13T to 13S: ColorOS to OxygenOS](https://droidwin.com/how-to-convert-oneplus-13t-to-13s-coloros-to-oxygenos)
+
+## 许可证
+
+本教程以 [**CC BY-SA 4.0**](https://creativecommons.org/licenses/by-sa/4.0/deed.zh)（署名-相同方式共享 4.0 国际）发布，全文见 [LICENSE](LICENSE)。
+
+转载或改编请注明出处并链接本仓库，衍生作品需以相同协议开放。线刷包中的 ColorOS 固件镜像（`super.img` 及各分区镜像）版权归 OnePlus / OPPO 所有，脚本与刷机流程出自 [koaaN 的 XDA 原帖](https://xdaforums.com/t/closed-rom-pkx110-oxygenos-convert-oneplus-13t-to-13s.4743853/)，本许可证仅覆盖本文档的整理与写作内容。
+
