@@ -143,9 +143,9 @@ Platform-Tools\fastboot.exe reboot recovery
 
 仓库体积所限，线刷包本体（`super.img` 及各分区镜像，约 13 GB）不在本仓库中，通过网盘分发：
 
-> **网盘链接**：（待填入）
+> **网盘链接**：https://www.guangyapan.com/s/1979060614228144197_almqraYA-L1jDEAo?code=72ow
 >
-> 提取码：（待填入）
+> 提取码：72ow
 
 下载后请核对文件完整（`super.img` 约 12 GB），解压到任意**纯英文路径**的目录再运行脚本。
 
